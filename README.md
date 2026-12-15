@@ -14,3 +14,6 @@ Aplicación de escritorio desarrollada en **JavaFX** con conexión a **MySQL** p
 1. **Base de datos:** Ejecutar `script/steamlite_bd.sql` en MySQL Workbench o consola MySQL.
 2. **Credenciales:** Verificar usuario y contraseña en `ConexionBD.java`.
 3. **Compilación y ejecución:** Abrir el proyecto con Maven en IntelliJ IDEA y ejecutar la clase `Launcher.java`.
+## Integrantes del Equipo
+- **Christian adasme** — [@chradasme-del](https://github.com/chradasme-del)
+- **Vicente Collin** — [@pashamama](https://github.com/pashamama)
