@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="12" stylesheets="@estilos.css" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.example.steamlite.controlador.MainController">
+    <padding>
+        <Insets bottom="20" left="20" right="20" top="20"/>
+    </padding>
+
+    <HBox alignment="CENTER_LEFT" spacing="15">
+        <Label styleClass="titulo" text="STEAMLITE - Catálogo Digital"/>
+        <Region HBox.hgrow="ALWAYS"/>
+        <TextField fx:id="txtBuscar" prefWidth="250" promptText="Buscar por código, nombre o tipo..."/>
+    </HBox>
+
+    <TableView fx:id="tablaProductos" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="colCodigo" prefWidth="95" text="Código"/>
+            <TableColumn fx:id="colTipo" prefWidth="80" text="Tipo"/>
+            <TableColumn fx:id="colNombre" prefWidth="180" text="Nombre"/>
+            <TableColumn fx:id="colEstudio" prefWidth="140" text="Estudio"/>
+            <TableColumn fx:id="colEstado" prefWidth="110" text="Estado"/>
+            <TableColumn fx:id="colPrecioFinal" prefWidth="115" text="Precio Final ($)"/>
+        </columns>
+    </TableView>
+
+    <HBox alignment="CENTER_RIGHT" spacing="10">
+        <Button onAction="#abrirNuevo" text="+ Nuevo Producto"/>
+        <Button onAction="#abrirEditar" text="Editar Seleccionado"/>
+        <Button onAction="#eliminarProducto" styleClass="btn-peligro" text="Eliminar"/>
+    </HBox>
+</VBox>
