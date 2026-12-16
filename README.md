@@ -17,3 +17,4 @@ Aplicación de escritorio desarrollada en **JavaFX** con conexión a **MySQL** p
 ## Integrantes del Equipo
 - **Christian adasme** — [@chradasme-del](https://github.com/chradasme-del)
 - **Vicente Collin** — [@pashamama](https://github.com/pashamama)
+- **Matias Vega**   — [@matiasvega31](https://github.com/matiasvega31)
