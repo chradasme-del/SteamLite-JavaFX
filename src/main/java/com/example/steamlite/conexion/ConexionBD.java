@@ -1,4 +1,4 @@
-package com.example.steamlite.dao;
+package com.example.steamlite.conexion;
 
 import java.sql.Connection;
 import java.sql.DriverManager;
